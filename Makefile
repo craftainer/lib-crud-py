@@ -20,7 +20,7 @@ ASSET := dist/$(NAME)-$(RELEASE_VERSION)
 # SYFT_IMAGE/UV_IMAGE manager in .github/renovate.json). It runs as root on
 # dist/ between `build` and the upload, so a retagged image must not be able
 # to rewrite the wheel and sdist.
-SYFT_IMAGE := anchore/syft:v1.52.0@sha256:500e2d872ac019436926e8322b4fc1f39441d94d21f6f4046c6ff29b30e8cb02
+SYFT_IMAGE := anchore/syft:v1.58.0@sha256:1be4f32a53fdf0e20751603b88a26853044648089a017cc5cad7f5778a9fda03
 
 # release.yml runs build/sbom/publish-packages on the bare runner, which has docker but
 # no uv; release-check runs in the devcontainer, which has uv. So use the
